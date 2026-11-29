@@ -1,0 +1,7 @@
+,frescos,lacteos,abarrotes,congelados,detergentes_papel,delicatessen
+frescos,1.0,0.101,-0.012,0.346,-0.102,0.245
+lacteos,0.101,1.0,0.728,0.124,0.662,0.406
+abarrotes,-0.012,0.728,1.0,-0.04,0.925,0.205
+congelados,0.346,0.124,-0.04,1.0,-0.132,0.391
+detergentes_papel,-0.102,0.662,0.925,-0.132,1.0,0.069
+delicatessen,0.245,0.406,0.205,0.391,0.069,1.0

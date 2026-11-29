@@ -2,6 +2,11 @@
 
 Registro de cada etapa del proyecto: qué cambió, en qué archivo y por qué. La versión más reciente va primero.
 
+## 2026-11-28 · v0.4 · EDA y visualizaciones
+- Sección 5: hallazgo 1 (bloque abarrotes–detergentes/papel–lácteos, con sensibilidad sin atípicos), hallazgo 2
+  (diferencias por canal con Mann-Whitney; región sin diferencias con Kruskal-Wallis) y hallazgo 3 (concentración del gasto).
+- Sección 6: figura 1 (boxplot por canal) y figura 2 (mapa de calor de correlaciones) para el informe; figuras de apoyo 0, 3 y 4.
+
 ## 2026-11-28 · v0.3 · Limpieza, transformación y validación
 - Sección 3: nombres en español/snake_case, `id_cliente`, decodificación de canal y región, marcas `es_atipico`,
   `n_categorias_atipicas` y `tiene_monto_muy_bajo`, `gasto_total`, participaciones `pct_*`, `log1p` y estandarización `z_*`.
