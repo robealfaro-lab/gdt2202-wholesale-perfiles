@@ -2,6 +2,10 @@
 
 Registro de cada etapa del proyecto: qué cambió, en qué archivo y por qué. La versión más reciente va primero.
 
+## 2026-11-28 · v1.0 · Documentación y entrega Sumativa 2
+- Diccionario de datos (`docs/diccionario_datos.xlsx` y `.md`, 33 variables) y linaje con huellas MD5 (`docs/linaje_datos.md`).
+- README final con estructura, pasos de reproducción y decisiones. Etiqueta `v1.0-sumativa2`.
+
 ## 2026-11-28 · v0.4 · EDA y visualizaciones
 - Sección 5: hallazgo 1 (bloque abarrotes–detergentes/papel–lácteos, con sensibilidad sin atípicos), hallazgo 2
   (diferencias por canal con Mann-Whitney; región sin diferencias con Kruskal-Wallis) y hallazgo 3 (concentración del gasto).
