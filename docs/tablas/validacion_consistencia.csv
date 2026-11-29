@@ -1,0 +1,11 @@
+regla,cumple
+Se conservan los 440 clientes,True
+id_cliente es único,True
+Sin valores nulos,True
+Montos de gasto positivos,True
+Montos idénticos al archivo original,True
+canal sin etiquetas faltantes (298 Horeca / 142 Retail),True
+gasto_total = suma de las 6 categorías,True
+Participaciones suman 1,True
+log1p es reversible (expm1),True
+Variables z con media 0 y desviación 1,True

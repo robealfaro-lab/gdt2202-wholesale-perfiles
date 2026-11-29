@@ -1,0 +1,9 @@
+aspecto,antes,despues
+Registros,440,440
+Variables,8,33
+Nombres de columnas,"Inglés, estilos mixtos","Español, snake_case"
+Tipo de canal y región,int64 (códigos 1-3),category (etiquetas) + código original
+Identificador,No existe,id_cliente (C001-C440)
+Variables derivadas,Ninguna,"gasto_total, 6 pct_, 6 log_, 6 z_"
+Marcas de calidad,Ninguna,"es_atipico, n_categorias_atipicas, tiene_monto_muy_bajo"
+Asimetría máxima (delicatessen),11.15,-1.09

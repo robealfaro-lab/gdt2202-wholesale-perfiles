@@ -2,6 +2,13 @@
 
 Registro de cada etapa del proyecto: qué cambió, en qué archivo y por qué. La versión más reciente va primero.
 
+## 2026-11-28 · v0.3 · Limpieza, transformación y validación
+- Sección 3: nombres en español/snake_case, `id_cliente`, decodificación de canal y región, marcas `es_atipico`,
+  `n_categorias_atipicas` y `tiene_monto_muy_bajo`, `gasto_total`, participaciones `pct_*`, `log1p` y estandarización `z_*`.
+- Evaluación de PCA (CP1 + CP2 = 71,3 % de la varianza): no se aplica reducción ahora; se reevalúa en el modelamiento.
+- Sección 4: 10 reglas de consistencia con `assert` (todas cumplen) y exportación de `data/processed/wholesale_preparado.csv`.
+- Decisión: los atípicos se conservan (clientes reales de alto volumen) en lugar de eliminarse.
+
 ## 2026-11-28 · v0.2 · Diagnóstico de calidad
 - Sección 2: nulos (0), duplicados completos y en las 6 variables de gasto (0), formato (canal/región como int64,
   nombres mixtos, sin ID), rangos (sin negativos ni ceros; 15 montos < 10 u.m.) y atípicos IQR (108 clientes).
