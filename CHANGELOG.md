@@ -2,6 +2,11 @@
 
 Registro de cada etapa del proyecto: qué cambió, en qué archivo y por qué. La versión más reciente va primero.
 
+## 2026-11-28 · v0.2 · Diagnóstico de calidad
+- Sección 2: nulos (0), duplicados completos y en las 6 variables de gasto (0), formato (canal/región como int64,
+  nombres mixtos, sin ID), rangos (sin negativos ni ceros; 15 montos < 10 u.m.) y atípicos IQR (108 clientes).
+- Evidencia exportada en `docs/tablas/diagnostico_calidad.csv` y `atipicos_iqr.csv`.
+
 ## 2026-11-28 · v0.1 · Carga inicial
 - Estructura de carpetas `data/raw`, `data/processed`, `notebooks`, `figures`, `docs`.
 - Archivo original `Wholesale customers data.csv` (AVA, Forma B) copiado a `data/raw/` como `wholesale_customers_data.csv`.

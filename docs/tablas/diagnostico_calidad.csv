@@ -1,0 +1,6 @@
+problema,evidencia,accion
+Valores nulos,0 nulos en 8 variables,No requiere imputación
+Duplicados,0 filas completas; 0 en las 6 variables de gasto,No requiere eliminación
+Formato,Channel/Region categóricas como int64; nombres en inglés y mixtos; sin ID,"Renombrar, decodificar y crear id_cliente"
+Atípicos altos (IQR),"108 clientes con ≥1 atípico; asimetría 2,56 a 11,15","Conservar, marcar y transformar con log1p"
+Montos muy bajos,15 montos < 10 u.m.,Conservar y marcar
