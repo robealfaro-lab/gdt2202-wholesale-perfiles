@@ -11,8 +11,8 @@ seis categorías, para diferenciar esa planificación. Metodología: CRISP-DM co
 | Objetivo específico | Estado |
 |---|---|
 | OE1 Calidad y preparación de datos | ✅ Completado en esta versión (Sumativa 2) |
-| OE2 Segmentación (K-means y Ward) | ⏳ Semana 7 (reprogramado, ver `CHANGELOG.md`) |
-| OE3 Caracterización y contraste con canal/región | 🔶 Contraste exploratorio por canal y región hecho en el EDA |
+| OE2 Segmentación (K-means y Ward) | ✅ 3 segmentos (13/12/2026, `notebooks/02_segmentacion.ipynb`); ver observación en `CHANGELOG.md` |
+| OE3 Caracterización y contraste con canal/región | ✅ Perfiles en `docs/tablas/seg_perfiles.csv` (ARI con canal 0,346; con región −0,007) |
 | OE4 Lineamientos y KPI | ⏳ Semana 8 |
 
 ## Estructura del repositorio

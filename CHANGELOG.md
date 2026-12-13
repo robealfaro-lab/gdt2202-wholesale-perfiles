@@ -2,6 +2,20 @@
 
 Registro de cada etapa del proyecto: qué cambió, en qué archivo y por qué. La versión más reciente va primero.
 
+## 2026-12-13 · v1.1 · Segmentación de clientes (OE2)
+- Nuevo `notebooks/02_segmentacion.ipynb`: K-means y Ward sobre `z_*`, k = 2 a 6; inercia (codo), silueta, ARI entre 10
+  ejecuciones (criterio de la Sumativa 1), ARI con una sola inicialización, ARI bootstrap y ARI K-means vs. Ward en
+  `docs/tablas/seg_metricas_k.csv`.
+- Selección k = 3 (único k del rango 3–5 que cumple los tres criterios): silueta 0,259; ARI 0,978 entre 10 ejecuciones
+  (n_init = 10 cada una); tamaño mínimo 81. k = 4 y k = 5 no cumplen la silueta (0,189 y 0,192).
+- **Observaciones de robustez:** ARI 0,643 con una sola inicialización y 0,444 entre K-means y Ward; ARI bootstrap 0,860.
+  Sensibilidad con y sin los 108 atípicos: ARI 0,792. Contraste: ARI 0,346 con canal y −0,007 con región.
+- Perfiles en `docs/tablas/seg_perfiles.csv`; figura `figures/figura05_segmentos_mix_canal.png`; asignación en
+  `data/processed/wholesale_segmentado.csv`.
+- **Nota de planificación:** el OE2 estaba previsto para la semana 6 (Sumativa 1) y se reprogramó a la semana 7, pero no
+  se ejecutó entonces. Se realiza en esta fecha, después de la Sumativa 2.
+- Script `figura_s3.py`: ajuste de diseño de la figura 1 de la Sumativa 2 para el informe de la Sumativa 3.
+
 ## 2026-11-28 · v1.0 · Documentación y entrega Sumativa 2
 - Diccionario de datos (`docs/diccionario_datos.xlsx` y `.md`, 33 variables) y linaje con huellas MD5 (`docs/linaje_datos.md`).
 - README final con estructura, pasos de reproducción y decisiones. Etiqueta `v1.0-sumativa2`.

@@ -1,0 +1,441 @@
+id_cliente,canal,region,segmento_id,segmento
+C001,Retail,Otra región,2,Gran comprador mixto
+C002,Retail,Otra región,2,Gran comprador mixto
+C003,Retail,Otra región,2,Gran comprador mixto
+C004,Horeca,Otra región,1,Cocina de frescos
+C005,Retail,Otra región,2,Gran comprador mixto
+C006,Retail,Otra región,2,Gran comprador mixto
+C007,Retail,Otra región,2,Gran comprador mixto
+C008,Retail,Otra región,2,Gran comprador mixto
+C009,Horeca,Otra región,0,Reposición de góndola
+C010,Retail,Otra región,2,Gran comprador mixto
+C011,Retail,Otra región,2,Gran comprador mixto
+C012,Retail,Otra región,1,Cocina de frescos
+C013,Retail,Otra región,2,Gran comprador mixto
+C014,Retail,Otra región,2,Gran comprador mixto
+C015,Retail,Otra región,2,Gran comprador mixto
+C016,Horeca,Otra región,1,Cocina de frescos
+C017,Retail,Otra región,0,Reposición de góndola
+C018,Horeca,Otra región,2,Gran comprador mixto
+C019,Retail,Otra región,2,Gran comprador mixto
+C020,Horeca,Otra región,0,Reposición de góndola
+C021,Retail,Otra región,2,Gran comprador mixto
+C022,Horeca,Otra región,1,Cocina de frescos
+C023,Horeca,Otra región,2,Gran comprador mixto
+C024,Retail,Otra región,2,Gran comprador mixto
+C025,Retail,Otra región,2,Gran comprador mixto
+C026,Retail,Otra región,0,Reposición de góndola
+C027,Horeca,Otra región,1,Cocina de frescos
+C028,Horeca,Otra región,1,Cocina de frescos
+C029,Retail,Otra región,2,Gran comprador mixto
+C030,Horeca,Otra región,1,Cocina de frescos
+C031,Horeca,Otra región,2,Gran comprador mixto
+C032,Horeca,Otra región,1,Cocina de frescos
+C033,Horeca,Otra región,1,Cocina de frescos
+C034,Horeca,Otra región,2,Gran comprador mixto
+C035,Horeca,Otra región,1,Cocina de frescos
+C036,Retail,Otra región,0,Reposición de góndola
+C037,Horeca,Otra región,2,Gran comprador mixto
+C038,Retail,Otra región,2,Gran comprador mixto
+C039,Retail,Otra región,0,Reposición de góndola
+C040,Horeca,Otra región,1,Cocina de frescos
+C041,Horeca,Otra región,2,Gran comprador mixto
+C042,Horeca,Otra región,2,Gran comprador mixto
+C043,Retail,Otra región,0,Reposición de góndola
+C044,Retail,Otra región,0,Reposición de góndola
+C045,Retail,Otra región,0,Reposición de góndola
+C046,Retail,Otra región,2,Gran comprador mixto
+C047,Retail,Otra región,2,Gran comprador mixto
+C048,Retail,Otra región,2,Gran comprador mixto
+C049,Retail,Otra región,2,Gran comprador mixto
+C050,Retail,Otra región,2,Gran comprador mixto
+C051,Horeca,Otra región,1,Cocina de frescos
+C052,Horeca,Otra región,0,Reposición de góndola
+C053,Retail,Otra región,2,Gran comprador mixto
+C054,Retail,Otra región,0,Reposición de góndola
+C055,Horeca,Otra región,1,Cocina de frescos
+C056,Horeca,Otra región,2,Gran comprador mixto
+C057,Retail,Otra región,2,Gran comprador mixto
+C058,Retail,Otra región,0,Reposición de góndola
+C059,Horeca,Otra región,1,Cocina de frescos
+C060,Horeca,Otra región,0,Reposición de góndola
+C061,Retail,Otra región,0,Reposición de góndola
+C062,Retail,Otra región,2,Gran comprador mixto
+C063,Retail,Otra región,2,Gran comprador mixto
+C064,Retail,Otra región,2,Gran comprador mixto
+C065,Horeca,Otra región,1,Cocina de frescos
+C066,Retail,Otra región,0,Reposición de góndola
+C067,Horeca,Otra región,0,Reposición de góndola
+C068,Retail,Otra región,2,Gran comprador mixto
+C069,Horeca,Otra región,2,Gran comprador mixto
+C070,Horeca,Otra región,1,Cocina de frescos
+C071,Horeca,Otra región,1,Cocina de frescos
+C072,Horeca,Otra región,2,Gran comprador mixto
+C073,Horeca,Otra región,1,Cocina de frescos
+C074,Retail,Otra región,2,Gran comprador mixto
+C075,Retail,Otra región,2,Gran comprador mixto
+C076,Horeca,Otra región,1,Cocina de frescos
+C077,Horeca,Otra región,1,Cocina de frescos
+C078,Retail,Otra región,2,Gran comprador mixto
+C079,Horeca,Otra región,1,Cocina de frescos
+C080,Horeca,Otra región,0,Reposición de góndola
+C081,Horeca,Otra región,1,Cocina de frescos
+C082,Retail,Otra región,0,Reposición de góndola
+C083,Retail,Otra región,2,Gran comprador mixto
+C084,Horeca,Otra región,1,Cocina de frescos
+C085,Retail,Otra región,0,Reposición de góndola
+C086,Retail,Otra región,2,Gran comprador mixto
+C087,Retail,Otra región,2,Gran comprador mixto
+C088,Horeca,Otra región,2,Gran comprador mixto
+C089,Horeca,Otra región,1,Cocina de frescos
+C090,Horeca,Otra región,2,Gran comprador mixto
+C091,Horeca,Otra región,1,Cocina de frescos
+C092,Horeca,Otra región,1,Cocina de frescos
+C093,Retail,Otra región,2,Gran comprador mixto
+C094,Horeca,Otra región,1,Cocina de frescos
+C095,Retail,Otra región,0,Reposición de góndola
+C096,Horeca,Otra región,0,Reposición de góndola
+C097,Retail,Otra región,0,Reposición de góndola
+C098,Horeca,Otra región,1,Cocina de frescos
+C099,Horeca,Otra región,1,Cocina de frescos
+C100,Horeca,Otra región,1,Cocina de frescos
+C101,Retail,Otra región,2,Gran comprador mixto
+C102,Retail,Otra región,2,Gran comprador mixto
+C103,Retail,Otra región,2,Gran comprador mixto
+C104,Horeca,Otra región,2,Gran comprador mixto
+C105,Horeca,Otra región,1,Cocina de frescos
+C106,Horeca,Otra región,1,Cocina de frescos
+C107,Retail,Otra región,0,Reposición de góndola
+C108,Retail,Otra región,2,Gran comprador mixto
+C109,Retail,Otra región,0,Reposición de góndola
+C110,Retail,Otra región,0,Reposición de góndola
+C111,Horeca,Otra región,1,Cocina de frescos
+C112,Retail,Otra región,2,Gran comprador mixto
+C113,Horeca,Otra región,1,Cocina de frescos
+C114,Horeca,Otra región,1,Cocina de frescos
+C115,Horeca,Otra región,1,Cocina de frescos
+C116,Horeca,Otra región,1,Cocina de frescos
+C117,Horeca,Otra región,1,Cocina de frescos
+C118,Horeca,Otra región,1,Cocina de frescos
+C119,Horeca,Otra región,1,Cocina de frescos
+C120,Horeca,Otra región,1,Cocina de frescos
+C121,Horeca,Otra región,1,Cocina de frescos
+C122,Horeca,Otra región,1,Cocina de frescos
+C123,Horeca,Otra región,1,Cocina de frescos
+C124,Retail,Otra región,2,Gran comprador mixto
+C125,Horeca,Otra región,1,Cocina de frescos
+C126,Horeca,Otra región,2,Gran comprador mixto
+C127,Horeca,Otra región,1,Cocina de frescos
+C128,Retail,Otra región,2,Gran comprador mixto
+C129,Horeca,Otra región,0,Reposición de góndola
+C130,Horeca,Otra región,1,Cocina de frescos
+C131,Horeca,Otra región,1,Cocina de frescos
+C132,Horeca,Otra región,1,Cocina de frescos
+C133,Horeca,Otra región,1,Cocina de frescos
+C134,Horeca,Otra región,1,Cocina de frescos
+C135,Horeca,Otra región,1,Cocina de frescos
+C136,Horeca,Otra región,1,Cocina de frescos
+C137,Horeca,Otra región,2,Gran comprador mixto
+C138,Horeca,Otra región,0,Reposición de góndola
+C139,Horeca,Otra región,2,Gran comprador mixto
+C140,Horeca,Otra región,1,Cocina de frescos
+C141,Horeca,Otra región,2,Gran comprador mixto
+C142,Horeca,Otra región,2,Gran comprador mixto
+C143,Horeca,Otra región,1,Cocina de frescos
+C144,Horeca,Otra región,1,Cocina de frescos
+C145,Horeca,Otra región,1,Cocina de frescos
+C146,Retail,Otra región,2,Gran comprador mixto
+C147,Horeca,Otra región,1,Cocina de frescos
+C148,Horeca,Otra región,1,Cocina de frescos
+C149,Horeca,Otra región,1,Cocina de frescos
+C150,Horeca,Otra región,1,Cocina de frescos
+C151,Horeca,Otra región,1,Cocina de frescos
+C152,Horeca,Otra región,1,Cocina de frescos
+C153,Horeca,Otra región,1,Cocina de frescos
+C154,Horeca,Otra región,1,Cocina de frescos
+C155,Horeca,Otra región,1,Cocina de frescos
+C156,Retail,Otra región,0,Reposición de góndola
+C157,Retail,Otra región,2,Gran comprador mixto
+C158,Horeca,Otra región,1,Cocina de frescos
+C159,Retail,Otra región,2,Gran comprador mixto
+C160,Retail,Otra región,0,Reposición de góndola
+C161,Retail,Otra región,2,Gran comprador mixto
+C162,Horeca,Otra región,1,Cocina de frescos
+C163,Horeca,Otra región,1,Cocina de frescos
+C164,Retail,Otra región,2,Gran comprador mixto
+C165,Retail,Otra región,2,Gran comprador mixto
+C166,Retail,Otra región,2,Gran comprador mixto
+C167,Retail,Otra región,2,Gran comprador mixto
+C168,Horeca,Otra región,0,Reposición de góndola
+C169,Horeca,Otra región,1,Cocina de frescos
+C170,Horeca,Otra región,1,Cocina de frescos
+C171,Retail,Otra región,0,Reposición de góndola
+C172,Retail,Otra región,0,Reposición de góndola
+C173,Horeca,Otra región,0,Reposición de góndola
+C174,Retail,Otra región,0,Reposición de góndola
+C175,Horeca,Otra región,1,Cocina de frescos
+C176,Retail,Otra región,0,Reposición de góndola
+C177,Horeca,Otra región,2,Gran comprador mixto
+C178,Horeca,Otra región,1,Cocina de frescos
+C179,Horeca,Otra región,1,Cocina de frescos
+C180,Horeca,Otra región,1,Cocina de frescos
+C181,Horeca,Otra región,2,Gran comprador mixto
+C182,Horeca,Otra región,2,Gran comprador mixto
+C183,Horeca,Otra región,0,Reposición de góndola
+C184,Horeca,Otra región,2,Gran comprador mixto
+C185,Horeca,Otra región,0,Reposición de góndola
+C186,Horeca,Otra región,1,Cocina de frescos
+C187,Horeca,Otra región,1,Cocina de frescos
+C188,Horeca,Otra región,0,Reposición de góndola
+C189,Retail,Otra región,2,Gran comprador mixto
+C190,Retail,Otra región,0,Reposición de góndola
+C191,Horeca,Otra región,1,Cocina de frescos
+C192,Horeca,Otra región,1,Cocina de frescos
+C193,Horeca,Otra región,1,Cocina de frescos
+C194,Retail,Otra región,0,Reposición de góndola
+C195,Horeca,Otra región,1,Cocina de frescos
+C196,Horeca,Otra región,2,Gran comprador mixto
+C197,Horeca,Lisboa,2,Gran comprador mixto
+C198,Retail,Lisboa,2,Gran comprador mixto
+C199,Horeca,Lisboa,1,Cocina de frescos
+C200,Horeca,Lisboa,1,Cocina de frescos
+C201,Retail,Lisboa,2,Gran comprador mixto
+C202,Retail,Lisboa,2,Gran comprador mixto
+C203,Horeca,Lisboa,2,Gran comprador mixto
+C204,Horeca,Lisboa,0,Reposición de góndola
+C205,Horeca,Lisboa,1,Cocina de frescos
+C206,Retail,Lisboa,0,Reposición de góndola
+C207,Horeca,Lisboa,1,Cocina de frescos
+C208,Retail,Lisboa,0,Reposición de góndola
+C209,Horeca,Lisboa,0,Reposición de góndola
+C210,Retail,Lisboa,2,Gran comprador mixto
+C211,Horeca,Lisboa,1,Cocina de frescos
+C212,Retail,Lisboa,2,Gran comprador mixto
+C213,Horeca,Lisboa,1,Cocina de frescos
+C214,Horeca,Lisboa,2,Gran comprador mixto
+C215,Retail,Lisboa,0,Reposición de góndola
+C216,Horeca,Lisboa,2,Gran comprador mixto
+C217,Retail,Lisboa,0,Reposición de góndola
+C218,Horeca,Lisboa,1,Cocina de frescos
+C219,Retail,Lisboa,0,Reposición de góndola
+C220,Horeca,Lisboa,1,Cocina de frescos
+C221,Horeca,Lisboa,1,Cocina de frescos
+C222,Horeca,Lisboa,0,Reposición de góndola
+C223,Horeca,Lisboa,1,Cocina de frescos
+C224,Retail,Lisboa,1,Cocina de frescos
+C225,Horeca,Lisboa,1,Cocina de frescos
+C226,Horeca,Lisboa,1,Cocina de frescos
+C227,Retail,Lisboa,2,Gran comprador mixto
+C228,Horeca,Lisboa,1,Cocina de frescos
+C229,Horeca,Lisboa,1,Cocina de frescos
+C230,Horeca,Lisboa,1,Cocina de frescos
+C231,Retail,Lisboa,2,Gran comprador mixto
+C232,Horeca,Lisboa,0,Reposición de góndola
+C233,Horeca,Lisboa,1,Cocina de frescos
+C234,Horeca,Lisboa,0,Reposición de góndola
+C235,Horeca,Lisboa,1,Cocina de frescos
+C236,Horeca,Lisboa,0,Reposición de góndola
+C237,Horeca,Lisboa,1,Cocina de frescos
+C238,Horeca,Lisboa,1,Cocina de frescos
+C239,Horeca,Lisboa,1,Cocina de frescos
+C240,Horeca,Lisboa,2,Gran comprador mixto
+C241,Horeca,Lisboa,2,Gran comprador mixto
+C242,Horeca,Lisboa,1,Cocina de frescos
+C243,Horeca,Lisboa,1,Cocina de frescos
+C244,Horeca,Lisboa,2,Gran comprador mixto
+C245,Horeca,Lisboa,2,Gran comprador mixto
+C246,Retail,Lisboa,0,Reposición de góndola
+C247,Horeca,Lisboa,1,Cocina de frescos
+C248,Horeca,Lisboa,1,Cocina de frescos
+C249,Horeca,Lisboa,1,Cocina de frescos
+C250,Horeca,Lisboa,1,Cocina de frescos
+C251,Horeca,Lisboa,1,Cocina de frescos
+C252,Retail,Lisboa,2,Gran comprador mixto
+C253,Horeca,Lisboa,1,Cocina de frescos
+C254,Horeca,Lisboa,2,Gran comprador mixto
+C255,Horeca,Lisboa,2,Gran comprador mixto
+C256,Horeca,Lisboa,1,Cocina de frescos
+C257,Horeca,Lisboa,1,Cocina de frescos
+C258,Horeca,Lisboa,1,Cocina de frescos
+C259,Horeca,Lisboa,2,Gran comprador mixto
+C260,Horeca,Lisboa,2,Gran comprador mixto
+C261,Horeca,Lisboa,1,Cocina de frescos
+C262,Horeca,Lisboa,1,Cocina de frescos
+C263,Horeca,Lisboa,1,Cocina de frescos
+C264,Horeca,Lisboa,1,Cocina de frescos
+C265,Retail,Lisboa,0,Reposición de góndola
+C266,Horeca,Lisboa,2,Gran comprador mixto
+C267,Retail,Lisboa,2,Gran comprador mixto
+C268,Horeca,Lisboa,1,Cocina de frescos
+C269,Retail,Lisboa,2,Gran comprador mixto
+C270,Horeca,Lisboa,1,Cocina de frescos
+C271,Horeca,Lisboa,1,Cocina de frescos
+C272,Horeca,Lisboa,1,Cocina de frescos
+C273,Horeca,Lisboa,0,Reposición de góndola
+C274,Horeca,Otra región,1,Cocina de frescos
+C275,Horeca,Otra región,1,Cocina de frescos
+C276,Horeca,Otra región,1,Cocina de frescos
+C277,Horeca,Otra región,2,Gran comprador mixto
+C278,Horeca,Otra región,1,Cocina de frescos
+C279,Horeca,Otra región,1,Cocina de frescos
+C280,Retail,Otra región,2,Gran comprador mixto
+C281,Horeca,Otra región,1,Cocina de frescos
+C282,Retail,Otra región,2,Gran comprador mixto
+C283,Horeca,Otra región,2,Gran comprador mixto
+C284,Horeca,Otra región,1,Cocina de frescos
+C285,Horeca,Otra región,2,Gran comprador mixto
+C286,Horeca,Otra región,1,Cocina de frescos
+C287,Horeca,Otra región,1,Cocina de frescos
+C288,Horeca,Otra región,1,Cocina de frescos
+C289,Horeca,Otra región,1,Cocina de frescos
+C290,Horeca,Otra región,1,Cocina de frescos
+C291,Horeca,Otra región,1,Cocina de frescos
+C292,Horeca,Otra región,1,Cocina de frescos
+C293,Horeca,Otra región,1,Cocina de frescos
+C294,Retail,Oporto,2,Gran comprador mixto
+C295,Horeca,Oporto,2,Gran comprador mixto
+C296,Retail,Oporto,0,Reposición de góndola
+C297,Horeca,Oporto,1,Cocina de frescos
+C298,Retail,Oporto,2,Gran comprador mixto
+C299,Retail,Oporto,2,Gran comprador mixto
+C300,Horeca,Oporto,1,Cocina de frescos
+C301,Retail,Oporto,2,Gran comprador mixto
+C302,Retail,Oporto,0,Reposición de góndola
+C303,Retail,Oporto,0,Reposición de góndola
+C304,Retail,Oporto,0,Reposición de góndola
+C305,Retail,Oporto,0,Reposición de góndola
+C306,Retail,Oporto,0,Reposición de góndola
+C307,Retail,Oporto,2,Gran comprador mixto
+C308,Horeca,Oporto,1,Cocina de frescos
+C309,Horeca,Oporto,1,Cocina de frescos
+C310,Retail,Oporto,0,Reposición de góndola
+C311,Horeca,Oporto,1,Cocina de frescos
+C312,Horeca,Oporto,1,Cocina de frescos
+C313,Retail,Oporto,0,Reposición de góndola
+C314,Horeca,Oporto,1,Cocina de frescos
+C315,Horeca,Oporto,1,Cocina de frescos
+C316,Retail,Oporto,2,Gran comprador mixto
+C317,Horeca,Oporto,1,Cocina de frescos
+C318,Horeca,Oporto,0,Reposición de góndola
+C319,Horeca,Oporto,1,Cocina de frescos
+C320,Retail,Oporto,2,Gran comprador mixto
+C321,Horeca,Oporto,1,Cocina de frescos
+C322,Horeca,Oporto,1,Cocina de frescos
+C323,Horeca,Oporto,1,Cocina de frescos
+C324,Horeca,Oporto,1,Cocina de frescos
+C325,Horeca,Oporto,1,Cocina de frescos
+C326,Horeca,Oporto,2,Gran comprador mixto
+C327,Horeca,Oporto,1,Cocina de frescos
+C328,Horeca,Oporto,1,Cocina de frescos
+C329,Horeca,Oporto,1,Cocina de frescos
+C330,Horeca,Oporto,1,Cocina de frescos
+C331,Horeca,Oporto,1,Cocina de frescos
+C332,Retail,Oporto,2,Gran comprador mixto
+C333,Horeca,Oporto,1,Cocina de frescos
+C334,Retail,Oporto,0,Reposición de góndola
+C335,Retail,Oporto,1,Cocina de frescos
+C336,Retail,Oporto,2,Gran comprador mixto
+C337,Horeca,Oporto,1,Cocina de frescos
+C338,Horeca,Oporto,1,Cocina de frescos
+C339,Horeca,Oporto,1,Cocina de frescos
+C340,Horeca,Oporto,1,Cocina de frescos
+C341,Retail,Otra región,0,Reposición de góndola
+C342,Retail,Otra región,2,Gran comprador mixto
+C343,Horeca,Otra región,0,Reposición de góndola
+C344,Retail,Otra región,0,Reposición de góndola
+C345,Horeca,Otra región,1,Cocina de frescos
+C346,Horeca,Otra región,0,Reposición de góndola
+C347,Retail,Otra región,2,Gran comprador mixto
+C348,Retail,Otra región,2,Gran comprador mixto
+C349,Horeca,Otra región,1,Cocina de frescos
+C350,Retail,Otra región,2,Gran comprador mixto
+C351,Horeca,Otra región,1,Cocina de frescos
+C352,Retail,Otra región,2,Gran comprador mixto
+C353,Horeca,Otra región,1,Cocina de frescos
+C354,Retail,Otra región,0,Reposición de góndola
+C355,Horeca,Otra región,2,Gran comprador mixto
+C356,Horeca,Otra región,0,Reposición de góndola
+C357,Horeca,Otra región,1,Cocina de frescos
+C358,Retail,Otra región,0,Reposición de góndola
+C359,Horeca,Otra región,2,Gran comprador mixto
+C360,Horeca,Otra región,0,Reposición de góndola
+C361,Horeca,Otra región,1,Cocina de frescos
+C362,Horeca,Otra región,1,Cocina de frescos
+C363,Horeca,Otra región,1,Cocina de frescos
+C364,Horeca,Otra región,0,Reposición de góndola
+C365,Horeca,Otra región,1,Cocina de frescos
+C366,Retail,Otra región,2,Gran comprador mixto
+C367,Horeca,Otra región,1,Cocina de frescos
+C368,Horeca,Otra región,1,Cocina de frescos
+C369,Horeca,Otra región,1,Cocina de frescos
+C370,Horeca,Otra región,1,Cocina de frescos
+C371,Retail,Otra región,2,Gran comprador mixto
+C372,Horeca,Otra región,1,Cocina de frescos
+C373,Horeca,Otra región,1,Cocina de frescos
+C374,Retail,Otra región,2,Gran comprador mixto
+C375,Horeca,Otra región,1,Cocina de frescos
+C376,Horeca,Otra región,1,Cocina de frescos
+C377,Retail,Otra región,2,Gran comprador mixto
+C378,Horeca,Otra región,1,Cocina de frescos
+C379,Horeca,Otra región,1,Cocina de frescos
+C380,Retail,Otra región,0,Reposición de góndola
+C381,Horeca,Otra región,1,Cocina de frescos
+C382,Horeca,Otra región,1,Cocina de frescos
+C383,Horeca,Otra región,2,Gran comprador mixto
+C384,Horeca,Otra región,1,Cocina de frescos
+C385,Horeca,Otra región,2,Gran comprador mixto
+C386,Horeca,Otra región,1,Cocina de frescos
+C387,Horeca,Otra región,1,Cocina de frescos
+C388,Horeca,Otra región,1,Cocina de frescos
+C389,Horeca,Otra región,1,Cocina de frescos
+C390,Horeca,Otra región,1,Cocina de frescos
+C391,Horeca,Otra región,1,Cocina de frescos
+C392,Horeca,Otra región,1,Cocina de frescos
+C393,Horeca,Otra región,0,Reposición de góndola
+C394,Horeca,Otra región,2,Gran comprador mixto
+C395,Horeca,Otra región,1,Cocina de frescos
+C396,Horeca,Otra región,1,Cocina de frescos
+C397,Retail,Otra región,2,Gran comprador mixto
+C398,Horeca,Otra región,1,Cocina de frescos
+C399,Horeca,Otra región,1,Cocina de frescos
+C400,Horeca,Otra región,1,Cocina de frescos
+C401,Horeca,Otra región,1,Cocina de frescos
+C402,Horeca,Otra región,1,Cocina de frescos
+C403,Horeca,Otra región,1,Cocina de frescos
+C404,Horeca,Otra región,0,Reposición de góndola
+C405,Horeca,Otra región,1,Cocina de frescos
+C406,Horeca,Otra región,1,Cocina de frescos
+C407,Horeca,Otra región,2,Gran comprador mixto
+C408,Retail,Otra región,2,Gran comprador mixto
+C409,Retail,Otra región,2,Gran comprador mixto
+C410,Horeca,Otra región,2,Gran comprador mixto
+C411,Horeca,Otra región,2,Gran comprador mixto
+C412,Horeca,Otra región,1,Cocina de frescos
+C413,Horeca,Otra región,0,Reposición de góndola
+C414,Horeca,Otra región,2,Gran comprador mixto
+C415,Horeca,Otra región,1,Cocina de frescos
+C416,Retail,Otra región,2,Gran comprador mixto
+C417,Retail,Otra región,2,Gran comprador mixto
+C418,Horeca,Otra región,0,Reposición de góndola
+C419,Retail,Otra región,0,Reposición de góndola
+C420,Horeca,Otra región,1,Cocina de frescos
+C421,Horeca,Otra región,0,Reposición de góndola
+C422,Retail,Otra región,2,Gran comprador mixto
+C423,Horeca,Otra región,1,Cocina de frescos
+C424,Retail,Otra región,2,Gran comprador mixto
+C425,Retail,Otra región,2,Gran comprador mixto
+C426,Horeca,Otra región,1,Cocina de frescos
+C427,Horeca,Otra región,2,Gran comprador mixto
+C428,Horeca,Otra región,2,Gran comprador mixto
+C429,Horeca,Otra región,1,Cocina de frescos
+C430,Horeca,Otra región,1,Cocina de frescos
+C431,Horeca,Otra región,2,Gran comprador mixto
+C432,Horeca,Otra región,2,Gran comprador mixto
+C433,Horeca,Otra región,1,Cocina de frescos
+C434,Horeca,Otra región,1,Cocina de frescos
+C435,Horeca,Otra región,2,Gran comprador mixto
+C436,Horeca,Otra región,2,Gran comprador mixto
+C437,Horeca,Otra región,1,Cocina de frescos
+C438,Retail,Otra región,2,Gran comprador mixto
+C439,Horeca,Otra región,1,Cocina de frescos
+C440,Horeca,Otra región,0,Reposición de góndola

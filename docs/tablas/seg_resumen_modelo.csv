@@ -1,0 +1,13 @@
+metrica,valor
+inercia,1553.34
+ari_10_ejecuciones,0.978
+ari_10_init_simple,0.643
+silueta_kmeans,0.259
+silueta_ward,0.255
+ari_kmeans_vs_ward,0.444
+ari_bootstrap_mediana,0.86
+tamano_minimo,81.0
+k,3.0
+ari_con_vs_sin_atipicos,0.792
+ari_vs_canal,0.346
+ari_vs_region,-0.007

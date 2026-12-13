@@ -1,0 +1,4 @@
+segmento_id,segmento,clientes,gasto_total_mediano,pct_gasto_cartera,pct_atipicos,horeca,retail,frescos,lacteos,abarrotes,congelados,detergentes_papel,delicatessen
+0,Reposición de góndola,81,27289.0,16.2,19.8,33,48,11.1,25.6,41.2,2.7,16.5,2.9
+1,Cocina de frescos,212,18498.0,30.6,14.2,209,3,51.4,11.3,14.0,15.7,2.6,4.9
+2,Gran comprador mixto,147,45833.0,53.2,42.2,56,91,32.0,19.7,25.8,7.5,9.5,5.6
