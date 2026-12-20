@@ -2,6 +2,10 @@
 
 Registro de cada etapa del proyecto: qué cambió, en qué archivo y por qué. La versión más reciente va primero.
 
+## 2026-12-20 · v1.2 · Comparación de configuraciones y figuras EFT
+- `comparar_configuraciones.py`: K-means k = 3 en tres espacios (base z, PCA 3 CP con 82 % de varianza, composición clr). Resultado en `docs/tablas/seg_configuraciones.csv`: PCA ARI 0,984 vs. base (silueta 0,331); composición ARI 0,328 (silueta 0,231). Se mantiene la base. Responde al feed forward de la Sumativa 2.
+- `figuras_eft.py`: figuras de la presentación EFT a partir de los datos procesados.
+
 ## 2026-12-13 · v1.1 · Segmentación de clientes (OE2)
 - Nuevo `notebooks/02_segmentacion.ipynb`: K-means y Ward sobre `z_*`, k = 2 a 6; inercia (codo), silueta, ARI entre 10
   ejecuciones (criterio de la Sumativa 1), ARI con una sola inicialización, ARI bootstrap y ARI K-means vs. Ward en

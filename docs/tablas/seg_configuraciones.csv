@@ -1,0 +1,4 @@
+configuracion,silueta,ari_10_ejecuciones,tamano_minimo,ari_vs_base,ari_vs_canal
+Base: z (log1p + estandarización),0.259,0.978,81,1.0,0.346
+"PCA sobre z (3 CP, ≥80 % var.)",0.331,0.996,82,0.984,0.35
+Composición (clr de % de gasto),0.231,1.0,92,0.328,0.274
